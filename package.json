@@ -1,0 +1,52 @@
+{
+  "name": "copper.rs",
+  "displayName": "Copper.rs",
+  "description": "Visual UI wrapper around Copper.rs utilities",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "cu.linkAsBP",
+          "when": "explorerResourceIsFolder",
+          "group": "navigation@1"
+        },
+        {
+          "command": "cu.linkAsRP",
+          "when": "explorerResourceIsFolder",
+          "group": "navigation@2"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "cu.linkAsBP",
+        "title": "MCBE: Link as Behavior Pack",
+        "category": "MCBE"
+      },
+      {
+        "command": "cu.linkAsRP",
+        "title": "MCBE: Link as Resource Pack",
+        "category": "MCBE"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3"
+  }
+}
