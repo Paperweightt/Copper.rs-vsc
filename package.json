@@ -1,10 +1,14 @@
 {
-  "name": "copper.rs",
+  "name": "Copper-rs",
   "displayName": "Copper.rs",
   "description": "Visual UI wrapper around Copper.rs utilities",
   "version": "0.0.1",
   "engines": {
     "vscode": "^1.85.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Paperweightt/Copper.rs-vsc"
   },
   "categories": [
     "Other"
